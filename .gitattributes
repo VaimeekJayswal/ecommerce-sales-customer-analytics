@@ -1,1 +1,2 @@
 powerbi/*.m linguist-detectable=false
+*.sql linguist-detectable
