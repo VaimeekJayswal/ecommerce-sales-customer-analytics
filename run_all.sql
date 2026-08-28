@@ -1,0 +1,16 @@
+@sql/00_reset.sql
+@sql/01_schema.sql
+@sql/02_indexes.sql
+@sql/03_seed_data.sql
+@sql/04_core_views.sql
+@sql/13_powerbi_views.sql
+@sql/05_revenue_analysis.sql
+@sql/06_customer_analysis.sql
+@sql/07_product_analysis.sql
+@sql/08_payment_analysis.sql
+@sql/09_shipment_analysis.sql
+@sql/10_order_analysis.sql
+@sql/11_advanced_analytics.sql
+@sql/12_performance_checks.sql
+@sql/14_validation.sql
+COMMIT;

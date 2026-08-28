@@ -1,0 +1,12 @@
+Calendar =
+VAR MinDate = MIN('vw_pbi_sales_fact'[order_date])
+VAR MaxDate = MAX('vw_pbi_sales_fact'[order_date])
+RETURN
+ADDCOLUMNS(
+ CALENDAR(MinDate, MaxDate),
+ "Year", YEAR([Date]),
+ "Quarter", "Q" & FORMAT([Date],"Q"),
+ "Month Number", MONTH([Date]),
+ "Month Name", FORMAT([Date],"MMM"),
+ "Year Month", FORMAT([Date],"YYYY-MM")
+)
